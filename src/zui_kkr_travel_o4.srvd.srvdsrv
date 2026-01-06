@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_KKR_TRAVEL'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_KKR_TRAVEL'
+  }
+}
+define service ZUI_KKR_TRAVEL_O4 provider contracts odata_v4_ui {
+  expose ZC_KKR_TRAVEL;
+}

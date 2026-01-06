@@ -1,0 +1,14 @@
+managed implementation in class zbp_i_r_kkr_travel unique;
+strict ( 2 );
+
+define behavior for zi_r_kkr_travel //alias <alias_name>
+persistent table zkkr_travel
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) TravelId;
+}

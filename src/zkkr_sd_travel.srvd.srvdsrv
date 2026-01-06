@@ -1,0 +1,4 @@
+@EndUserText.label: 'Servivce Def.'
+define service Zkkr_sd_travel {
+  expose ZR_KKR_TRAVEL_dup;
+}

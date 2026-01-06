@@ -1,0 +1,4 @@
+@EndUserText.label: 'test3'
+define service Zkkr_sd_travel_test3 {
+  expose zI_kkr_r_travel;
+}

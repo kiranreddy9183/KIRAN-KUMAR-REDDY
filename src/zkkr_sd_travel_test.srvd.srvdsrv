@@ -1,0 +1,4 @@
+@EndUserText.label: 'For Test CDS'
+define service Zkkr_sd_travel_test {
+  expose ZR_KKR_TRAVEL_dup_test;
+}

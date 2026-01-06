@@ -1,0 +1,5 @@
+CLASS zbp_i_kkr_r_travel DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zi_kkr_r_travel.
+ENDCLASS.
+
+CLASS zbp_i_kkr_r_travel IMPLEMENTATION.
+ENDCLASS.

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Final1'
+define service Zkkr_sd_travel_Final1 {
+  expose zkkr_i_travel;
+}
